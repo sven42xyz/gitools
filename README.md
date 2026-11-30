@@ -4,6 +4,8 @@
 
 **A fast, minimal CLI to inspect and act on many git repositories at once — with a live watch mode.**
 
+Website: **[gitls.chapter42.de](https://gitls.chapter42.de)**
+
 ![gitls demo](docs/switch-demo.gif)
 
 <sub>*Watch mode: a live status table you can drive — here switching a branch across every clean repo.*</sub>

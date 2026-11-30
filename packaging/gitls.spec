@@ -4,7 +4,7 @@ Release:        1%{?dist}
 Summary:        Fast, minimal tool to inspect and act on multiple git repositories
 
 License:        MIT
-URL:            https://github.com/sven42xyz/gitools
+URL:            https://gitls.chapter42.de
 Source0:        https://github.com/sven42xyz/gitools/archive/refs/tags/v%{version}.tar.gz
 
 BuildRequires:  gcc

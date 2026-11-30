@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Sven Siepermann <sven@siepermann.dev>
 Build-Depends: debhelper-compat (= 13), libgit2-dev
 Standards-Version: 4.6.0
-Homepage: https://github.com/sven42xyz/gitools
+Homepage: https://gitls.chapter42.de
 Rules-Requires-Root: no
 
 Package: gitls
